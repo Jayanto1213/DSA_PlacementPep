@@ -1,0 +1,2 @@
+public class SpaceComplexity {
+}
